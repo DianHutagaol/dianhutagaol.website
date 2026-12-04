@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Biodata | Angke Restaurant</title>
+</head>
+
+<body class="min-h-screen overflow-x-hidden bg-[#1D3445] text-[#e7ddcf]">
+
+<header class="sticky top-0 z-50 border-b border-[#D6A052]/20 bg-[#1D3445]">
+  <nav class="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-8 md:px-12">
+
+    <a href="index.html" aria-label="Angke Restaurant Home">
+      <img src="https://www.angke.com/img/logoangkeweb.svg" alt="Angke Restaurant Logo" class="h-10 w-auto sm:h-12">
+    </a>
+
+    <button id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="rounded border border-[#D6A052]/60 px-3 py-2 text-sm text-[#D6A052] md:hidden">☰ MENU</button>
+
+    <div id="mainNav" class="hidden w-full flex-col gap-3 border-t border-[#D6A052]/20 pt-4 text-center md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:border-0 md:pt-0">
+      <a href="index.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">HOME</a>
+      <a href="biodata.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">BIODATA</a>
+      <a href="contact_us.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">CONTACT</a>
+      <a href="posts.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">POSTS</a>
+      <a href="freepage.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">FREE PAGE</a>
+    </div>
+
+  </nav>
+</header>
+
+<main class="mx-auto min-h-[70vh] w-full max-w-7xl px-4 py-12 sm:px-8 md:px-12">
+
+<section class="mx-auto max-w-4xl">
+
+  <p class="mb-3 text-xs font-bold tracking-[0.35em] text-[#D6A052]">GET TO KNOW ME</p>
+
+  <h1 class="mb-8 font-serif text-4xl text-[#e7ddcf] sm:text-5xl">Student Biodata</h1>
+
+  <div class="grid items-center gap-8 rounded-2xl border border-[#D6A052]/30 bg-[#254356] p-6 shadow-lg md:grid-cols-[260px_1fr] md:p-10">
+
+    <img src="images/FotoSendiri.png" alt="Foto mahasiswa" class="h-72 w-full rounded-xl border-2 border-[#D6A052] object-cover md:h-80">
+
+    <div class="space-y-4 text-sm leading-7">
+
+      <div>
+        <p class="text-xs tracking-widest text-[#D6A052]">FULL NAME</p>
+        <p class="font-semibold">Dian Marcell Hutagaol</p>
+      </div>
+
+      <div>
+        <p class="text-xs tracking-widest text-[#D6A052]">STUDENT ID (NIM)</p>
+        <p class="font-semibold">2581032</p>
+      </div>
+
+      <div>
+        <p class="text-xs tracking-widest text-[#D6A052]">FACULTY / MAJOR</p>
+        <p class="font-semibold">Teknologi Informasi / Teknik Informatika</p>
+      </div>
+
+      <div>
+        <p class="text-xs tracking-widest text-[#D6A052]">HOBBIES</p>
+        <p>Enjoys playing soccer and Reading books across various categories.</p>
+      </div>
+
+      <div>
+        <p class="text-xs tracking-widest text-[#D6A052]">SKILLS</p>
+        <p>I am currently developing my expertise as a UI/UX designer. This process involves everything from defining themes and This process involves everything from defining themes and color palettes to structuring the visual flow and functionality—all driven by my own ideas and creativity. When I find inspiration in something I see, I reinterpret its form or underlying value and integrate it into my own UI/UX work. As a result, my designs are unique and distinct, ensuring they don’t look like generic, run-of-the-mill work found elsewhere.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <section class="mt-10 rounded-2xl border border-[#D6A052]/30 p-6 sm:p-8">
+
+    <p class="mb-3 text-xs font-bold tracking-[0.3em] text-[#D6A052]">MY LEARNING JOURNEY</p>
+
+    <h2 class="mb-4 font-serif text-3xl">Class Testimonial</h2>
+
+    <p class="text-justify text-sm leading-8">
+      Throughout this course, I learned how to build web pages using HTML, CSS, Tailwind CSS, and JavaScript. I enjoyed the process of structuring the website’s interface to make it clean and responsive. My biggest challenge was managing the layout and ensuring that every element appeared well across various screen sizes. This course has given me a better understanding of the website creation process, and I look forward to further developing my web development skills.
+    </p>
+
+  </section>
+
+</section>
+</main>
+
+<footer class="border-t border-[#D6A052]/30 bg-[#1D3445] px-4 py-8 text-center text-xs text-[#D6A052]">
+
+  <div class="mb-4 flex flex-wrap justify-center gap-5">
+    <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="hover:text-white">FTI UNAI</a>
+    <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="hover:text-white">UNAI WEBSITE</a>
+  </div>
+
+  © 2026 Angke Restaurant. All Rights Reserved.
+
+</footer>
+
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  const mainNav = document.getElementById("mainNav");
+
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener("click", () => {
+      const open = !mainNav.classList.contains("hidden");
+
+      mainNav.classList.toggle("hidden");
+      mainNav.classList.toggle("flex");
+
+      menuToggle.setAttribute("aria-expanded", String(!open));
+    });
+  }
+</script>
+
+</body>
+</html>
