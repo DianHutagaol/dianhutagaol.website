@@ -1,0 +1,52 @@
+Nama                             : Dian Marcell Hutagaol
+NIM                              : 2581032
+Tautan Domain Saya               : https://www.dianhutagaol.website/
+Tautan Repository                : https://github.com/DianHutagaol/dianhutagaol.website
+Nama website yang saya tiru ialah: angke.com
+
+Penjelasan 5 KELAS TAILWIND CSS dan 1 awalan responsif 
+
+1. bg-[#1D3445]
+   Fungsi: Memberikan warna latar belakang biru gelap sesuai kode warna yang ditentukan.
+   Penggunaan: Digunakan pada bagian <body>, <header>, dan beberapa <section> agar tampilan website memiliki warna utama yang konsisten.
+
+2. text-[#e7ddcf]
+   Fungsi: Mengatur warna tulisan menjadi krem agar terlihat jelas di atas latar belakang gelap.
+   Penggunaan: Digunakan pada bagian <body>, paragraf About Us, deskripsi menu, Wedding Events, dan Footer.
+
+3. flex
+   Fungsi: Mengatur tata letak elemen menggunakan Flexbox agar elemen dapat disusun dan disejajarkan dengan mudah.
+   Penggunaan: Digunakan pada bagian <nav> untuk mengatur posisi menu About Us, Menu, Wedding, dan Rooms. Juga digunakan pada tombol Locations dan bagian lainnya.
+
+4. grid
+   Fungsi: Mengatur tata letak elemen menjadi baris dan kolom sehingga susunan konten lebih terstruktur.
+   Penggunaan: Digunakan pada bagian About Us, Wedding Package, Restaurant Gallery, Restaurant Branches, dan Footer.
+
+5. object-cover
+   Fungsi: Membuat gambar memenuhi ukuran area yang tersedia tanpa mengubah perbandingan ukuran aslinya.
+   Penggunaan: Digunakan pada gambar Hero, gambar makanan, gambar Wedding Package, Gallery, dan Restaurant Branches agar tampilannya rapi.
+
+
+SATU AWALAN RESPONSIF (RESPONSIVE PREFIX)
+
+md:
+
+Fungsi: Fungsinya adalah mengatur perubahan tampilan website ketika dibuka pada layar berukuran medium (tablet) atau lebih besar (komputer). Dengan demikian, tampilan website dapat menyesuaikan ukuran perangkat.
+
+Contoh penggunaan:
+<div class="grid items-center gap-12 md:grid-cols-2">
+
+Penjelasan:
+- grid digunakan untuk membuat tata letak berbentuk kolom dan baris.
+- items-center digunakan untuk menyelaraskan elemen di tengah.
+- gap-12 memberikan jarak antara elemen.
+- md:grid-cols-2 membuat tampilan menjadi dua kolom ketika ukuran layar mencapai 768 piksel atau lebih.
+
+Penggunaan: Pada bagian About Us, Our Cuisine, dan Wedding Events untuk mengatur posisi gambar dan teks agar berdampingan pada layar yang lebih besar.
+
+
+KESIMPULAN
+
+Kelima kelas Tailwind CSS tersebut merupakan kelas penting dalam pembuatan website Angke Restaurant karena digunakan untuk mengatur warna latar belakang, warna tulisan, tata letak, dan tampilan gambar. Sementara itu, awalan responsif md: digunakan agar susunan website dapat menyesuaikan ukuran layar perangkat.
+
+Dengan penggunaan kelas-kelas tersebut, website Angke Restaurant menjadi lebih rapi, menarik, dan nyaman digunakan baik melalui HP maupun computer.
