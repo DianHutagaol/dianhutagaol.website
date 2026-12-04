@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Contact Us | Angke Restaurant</title>
+</head>
+
+<body class="min-h-screen overflow-x-hidden bg-[#1D3445] text-[#e7ddcf]">
+
+<header class="sticky top-0 z-50 border-b border-[#D6A052]/20 bg-[#1D3445]">
+  <nav class="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-8 md:px-12">
+
+    <a href="index.html" aria-label="Angke Restaurant Home">
+      <img src="https://www.angke.com/img/logoangkeweb.svg" alt="Angke Restaurant Logo" class="h-10 w-auto sm:h-12">
+    </a>
+
+    <button id="menuToggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="rounded border border-[#D6A052]/60 px-3 py-2 text-sm text-[#D6A052] md:hidden">☰ MENU</button>
+
+    <div id="mainNav" class="hidden w-full flex-col gap-3 border-t border-[#D6A052]/20 pt-4 text-center md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:border-0 md:pt-0">
+      <a href="index.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">HOME</a>
+      <a href="biodata.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">BIODATA</a>
+      <a href="contact_us.html" class="text-xs font-semibold tracking-widest text-[#D6A052] hover:text-white">CONTACT</a>
+      
+    </div>
+
+  </nav>
+</header>
+
+<main class="mx-auto min-h-[70vh] w-full max-w-7xl px-4 py-12 sm:px-8 md:px-12">
+
+<section class="mx-auto max-w-3xl">
+
+  <p class="mb-3 text-xs font-bold tracking-[0.35em] text-[#D6A052]">LET'S CONNECT</p>
+
+  <h1 class="mb-3 font-serif text-4xl sm:text-5xl">Student Registration Form</h1>
+
+  <p class="mb-8 text-sm leading-7 text-[#d4c9b9]">
+    Silakan isi seluruh data berikut. Gunakan data contoh/fiktif saat demonstrasi tugas.
+  </p>
+
+  <form id="registrationForm" novalidate class="space-y-5 rounded-2xl border border-[#D6A052]/30 bg-[#254356] p-5 shadow-lg sm:p-8">
+
+    <div>
+      <label for="fullName" class="mb-2 block text-sm font-semibold">Full Name</label>
+      <input id="fullName" name="fullName" type="text" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none transition focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40" placeholder="Nama lengkap">
+    </div>
+
+    <div>
+      <label for="nim" class="mb-2 block text-sm font-semibold">Student ID (NIM)</label>
+      <input id="nim" name="nim" type="text" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none transition focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40" placeholder="Nomor induk mahasiswa">
+    </div>
+
+    <div>
+      <label for="email" class="mb-2 block text-sm font-semibold">Email Address</label>
+      <input id="email" name="email" type="email" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40" placeholder="nama@email.com">
+    </div>
+
+    <div>
+      <label for="faculty" class="mb-2 block text-sm font-semibold">Faculty / Major</label>
+      <select id="faculty" name="faculty" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40">
+        <option value="">Pilih fakultas / program studi</option>
+        <option>Teknik Informatika</option>
+        <option>Sistem Informasi</option>
+        <option>Lainnya</option>
+      </select>
+    </div>
+
+    <div>
+      <label for="birthDate" class="mb-2 block text-sm font-semibold">Date of Birth</label>
+      <input id="birthDate" name="birthDate" type="date" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40">
+    </div>
+
+    <fieldset>
+      <legend class="mb-2 text-sm font-semibold">Gender</legend>
+      <div class="flex gap-6 text-sm">
+        <label class="flex items-center gap-2">
+          <input type="radio" name="gender" value="Male" class="accent-[#D6A052]"> Male
+        </label>
+        <label class="flex items-center gap-2">
+          <input type="radio" name="gender" value="Female" class="accent-[#D6A052]"> Female
+        </label>
+      </div>
+    </fieldset>
+
+    <div>
+      <label for="address" class="mb-2 block text-sm font-semibold">Address</label>
+      <textarea id="address" name="address" rows="3" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40" placeholder="Alamat lengkap"></textarea>
+    </div>
+
+    <div>
+      <label for="phone" class="mb-2 block text-sm font-semibold">Phone Number</label>
+      <input id="phone" name="phone" type="tel" inputmode="numeric" class="w-full rounded-lg border border-[#78909c] bg-[#1D3445] px-4 py-3 text-white outline-none focus:border-[#D6A052] focus:ring-2 focus:ring-[#D6A052]/40" placeholder="Minimal 10 digit">
+    </div>
+
+    <p id="formMessage" role="alert" aria-live="polite" class="hidden rounded-lg px-4 py-3 text-sm"></p>
+
+    <div class="flex flex-wrap gap-3">
+      <button type="submit" class="bg-[#D6A052] px-7 py-3 text-sm font-bold tracking-wider text-[#1D3445] transition hover:bg-[#e8bd7e]">SUBMIT FORM</button>
+
+      <button type="reset" class="border border-[#D6A052] px-7 py-3 text-sm font-bold text-[#D6A052] transition hover:bg-[#D6A052] hover:text-[#1D3445]">RESET</button>
+    </div>
+
+  </form>
+
+  <p class="mt-5 text-xs leading-6 text-[#c8bdad]">
+    Demo front-end: data tidak dikirim, disimpan, atau diteruskan ke server.
+  </p>
+
+</section>
+</main>
+
+<footer class="border-t border-[#D6A052]/30 bg-[#1D3445] px-4 py-8 text-center text-xs text-[#D6A052]">
+
+  <div class="mb-4 flex flex-wrap justify-center gap-5">
+    <a href="https://fti.unai.edu/" target="_blank" rel="noopener noreferrer" class="hover:text-white">FTI UNAI</a>
+
+    <a href="https://unai.edu/" target="_blank" rel="noopener noreferrer" class="hover:text-white">UNAI WEBSITE</a>
+  </div>
+
+  © 2026 Angke Restaurant. All Rights Reserved.
+
+</footer>
+
+<script>
+  const menuToggle = document.getElementById("menuToggle");
+  const mainNav = document.getElementById("mainNav");
+
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener("click", () => {
+      const open = !mainNav.classList.contains("hidden");
+
+      mainNav.classList.toggle("hidden");
+      mainNav.classList.toggle("flex");
+
+      menuToggle.setAttribute("aria-expanded", String(!open));
+    });
+  }
+</script>
+
+<script>
+const form = document.getElementById("registrationForm");
+const message = document.getElementById("formMessage");
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const fields = ["fullName", "nim", "email", "faculty", "birthDate", "address", "phone"];
+
+  for (const id of fields) {
+    if (!document.getElementById(id).value.trim()) {
+      showMessage("Mohon lengkapi semua kolom yang wajib diisi.", false);
+      document.getElementById(id).focus();
+      return;
+    }
+  }
+
+  if (!form.querySelector('input[name="gender"]:checked')) {
+    showMessage("Silakan pilih jenis kelamin.", false);
+    return;
+  }
+
+  const email = document.getElementById("email").value.trim();
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showMessage("Format email tidak valid. Periksa kembali alamat email.", false);
+    document.getElementById("email").focus();
+    return;
+  }
+
+  const phone = document.getElementById("phone").value.trim();
+
+  if (!/^\d+$/.test(phone)) {
+    showMessage("Nomor telepon hanya boleh berisi angka.", false);
+    document.getElementById("phone").focus();
+    return;
+  }
+
+  if (phone.length < 10) {
+    showMessage("Nomor telepon harus memiliki minimal 10 digit.", false);
+    document.getElementById("phone").focus();
+    return;
+  }
+
+  form.reset();
+  showMessage("Validation successful—this is a demonstration form.", true);
+});
+
+form.addEventListener("reset", () => message.classList.add("hidden"));
+
+function showMessage(text, success) {
+  message.textContent = text;
+  message.className = "rounded-lg px-4 py-3 text-sm " +
+    (success ? "bg-green-900/50 text-green-200" : "bg-red-900/50 text-red-200");
+}
+</script>
+
+</body>
+</html>
