@@ -1,0 +1,884 @@
+  <!DOCTYPE html>
+  <html lang="id">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Creative Space | Angke Restaurant</title>
+  </head>
+
+  <body class="min-h-screen overflow-x-hidden bg-[#1D3445] text-[#e7ddcf]">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 border-b border-[#D6A052]/20 bg-[#1D3445]">
+
+    <nav class="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-8 md:px-12">
+
+      <a href="index.html" aria-label="Angke Restaurant Home">
+        <img
+          src="https://www.angke.com/img/logoangkeweb.svg"
+          alt="Angke Restaurant Logo"
+          class="h-10 w-auto sm:h-12">
+      </a>
+
+      <button
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        class="rounded border border-[#D6A052]/60 px-3 py-2 text-sm text-[#D6A052] md:hidden">
+        ☰ MENU
+      </button>
+
+      <div
+        id="mainNav"
+        class="hidden w-full flex-col gap-3 border-t border-[#D6A052]/20 pt-4 text-center md:flex md:w-auto md:flex-row md:items-center md:gap-6 md:border-0 md:pt-0">
+
+        <a href="index.html"
+          class="text-xs font-semibold tracking-widest text-[#D6A052] transition hover:text-white">
+          HOME
+        </a>
+
+        <a href="biodata.html"
+          class="text-xs font-semibold tracking-widest text-[#D6A052] transition hover:text-white">
+          BIODATA
+        </a>
+
+        <a href="contact_us.html"
+          class="text-xs font-semibold tracking-widest text-[#D6A052] transition hover:text-white">
+          CONTACT
+        </a>
+
+        <a href="posts.html"
+          class="text-xs font-semibold tracking-widest text-[#D6A052] transition hover:text-white">
+          POSTS
+        </a>
+
+        <a href="freepage.html"
+          aria-current="page"
+          class="text-xs font-semibold tracking-widest text-white transition hover:text-[#D6A052]">
+          FREE PAGE
+        </a>
+
+      </div>
+
+    </nav>
+  </header>
+
+
+  <main>
+
+  <!-- HERO SECTION -->
+  <section class="bg-[#1D3445] px-4 py-16 sm:px-8 md:px-12 md:py-24">
+    <div class="mx-auto grid max-w-7xl items-center gap-10 md:grid-cols-2">
+
+      <div>
+        <p class="mb-5 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          FREE CONTENT / CREATIVE SPACE
+        </p>
+
+        <h1 class="font-serif text-4xl leading-tight text-[#e7ddcf] sm:text-5xl lg:text-6xl">
+          A Taste of Heritage,
+          <span class="italic text-[#D6A052]">
+            Told Through Stories
+          </span>
+        </h1>
+
+        <div class="my-7 h-px w-20 bg-[#D6A052]"></div>
+
+        <p class="max-w-xl text-justify text-sm leading-8 text-[#d4c9b9]">
+          Sebuah ruang kreatif yang mengeksplorasi keindahan budaya
+          Tionghoa melalui kuliner, suasana restoran, desain visual,
+          dan cerita di balik setiap pengalaman bersama Angke Restaurant.
+        </p>
+
+        <a
+          href="#project-gallery"
+          class="mt-8 inline-block bg-[#D6A052] px-8 py-4 text-xs font-bold tracking-widest text-[#1D3445] transition hover:bg-[#e8bd7e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D6A052]"
+        >
+          EXPLORE CREATIVE GALLERY
+        </a>
+      </div>
+
+      <div class="relative aspect-video w-full overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#142531]">
+        <video
+          src="images/video_kreasi.mp4"
+          aria-label="Koleksi hidangan Angke Restaurant"
+          class="pointer-events-none h-full w-full object-cover"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- PROJECT GALLERY -->
+  <section id="project-gallery"
+          class="bg-[#254356] px-4 py-20 sm:px-8 md:px-12">
+
+    <div class="mx-auto max-w-7xl">
+
+      <div class="mb-12 text-center">
+
+        <p class="mb-3 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          MY CREATIVE PROJECT
+        </p>
+
+        <h2 class="font-serif text-3xl text-[#e7ddcf] sm:text-4xl">
+          Exploring The Angke Experience
+        </h2>
+
+        <p class="mx-auto mt-5 max-w-2xl text-sm leading-8 text-[#d4c9b9]">
+          Galeri kreatif yang menampilkan inspirasi visual dari
+          hidangan, interior, dan suasana Angke Restaurant.
+          Setiap gambar menggambarkan bagian berbeda dari pengalaman restoran.
+        </p>
+
+      </div>
+
+
+      <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+
+        <!-- GALLERY 1 -->
+        <article class="group overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#1D3445]">
+
+          <div class="overflow-hidden">
+            <img
+              src="images/INTERIOR.png"
+              alt="Suasana ballroom Angke"
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+
+          <div class="p-6">
+
+            <p class="mb-2 text-xs tracking-widest text-[#D6A052]">
+              PROJECT 01 / INTERIOR
+            </p>
+
+            <h3 class="mb-3 font-serif text-2xl">
+              Elegant Ambience
+            </h3>
+
+            <p class="text-sm leading-7 text-[#d4c9b9]">
+              Mengabadikan keindahan interior restoran yang elegan,
+              hangat, dan memberikan pengalaman bersantap yang berkesan.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- GALLERY 2 -->
+        <article class="group overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#1D3445]">
+
+          <div class="overflow-hidden">
+            <img
+              src="images/CUISINE.png"
+              alt="Hidangan khas Angke Restaurant"
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+
+          <div class="p-6">
+
+            <p class="mb-2 text-xs tracking-widest text-[#D6A052]">
+              PROJECT 02 / CUISINE
+            </p>
+
+            <h3 class="mb-3 font-serif text-2xl">
+              Authentic Cuisine
+            </h3>
+
+            <p class="text-sm leading-7 text-[#d4c9b9]">
+              Menampilkan kekayaan kuliner Tionghoa melalui
+              berbagai hidangan yang terinspirasi dari resep tradisional.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- GALLERY 3 -->
+        <article class="group overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#1D3445]">
+
+          <div class="overflow-hidden">
+            <img
+              src="images/CELEBRATION.png"
+              alt="Ruangan acara Angke Restaurant"
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+
+          <div class="p-6">
+
+            <p class="mb-2 text-xs tracking-widest text-[#D6A052]">
+              PROJECT 03 / CELEBRATION
+            </p>
+
+            <h3 class="mb-3 font-serif text-2xl">
+              Special Celebrations
+            </h3>
+
+            <p class="text-sm leading-7 text-[#d4c9b9]">
+              Menggambarkan berbagai ruang perayaan yang dirancang
+              untuk menghadirkan momen istimewa bersama keluarga.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- GALLERY 4 -->
+        <article class="group overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#1D3445]">
+
+          <div class="overflow-hidden">
+            <img
+              src="images/ATMOSPHERE.png"
+              alt="Interior ruangan Angke Restaurant"
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+
+          <div class="p-6">
+
+            <p class="mb-2 text-xs tracking-widest text-[#D6A052]">
+              PROJECT 04 / ATMOSPHERE
+            </p>
+
+            <h3 class="mb-3 font-serif text-2xl">
+              Warm Atmosphere
+            </h3>
+
+            <p class="text-sm leading-7 text-[#d4c9b9]">
+              Mengeksplorasi suasana restoran yang nyaman
+              melalui perpaduan interior dan pencahayaan.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- GALLERY 5 -->
+        <article class="group overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#1D3445]">
+
+          <div class="overflow-hidden">
+            <img
+              src="images/DESIGN.png"
+              alt="Area restoran Angke"
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+
+          <div class="p-6">
+
+            <p class="mb-2 text-xs tracking-widest text-[#D6A052]">
+              PROJECT 05 / DESIGN
+            </p>
+
+            <h3 class="mb-3 font-serif text-2xl">
+              Cultural Details
+            </h3>
+
+            <p class="text-sm leading-7 text-[#d4c9b9]">
+              Memperlihatkan detail visual yang menjadi bagian
+              dari identitas dan karakter restoran.
+            </p>
+
+          </div>
+
+        </article>
+
+
+        <!-- GALLERY 6 -->
+        <article class="group overflow-hidden rounded-xl border border-[#D6A052]/30 bg-[#1D3445]">
+
+          <div class="overflow-hidden">
+            <img
+              src="images/FOOD STORY.png"
+              alt="Koleksi kuliner Angke"
+              class="h-60 w-full object-cover transition duration-500 group-hover:scale-105">
+          </div>
+
+          <div class="p-6">
+
+            <p class="mb-2 text-xs tracking-widest text-[#D6A052]">
+              PROJECT 06 / FOOD STORY
+            </p>
+
+            <h3 class="mb-3 font-serif text-2xl">
+              A Culinary Journey
+            </h3>
+
+            <p class="text-sm leading-7 text-[#d4c9b9]">
+              Mengangkat cerita kuliner sebagai bentuk
+              penghargaan terhadap tradisi dan warisan budaya.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CREATIVE CONCEPT / MINI PORTFOLIO -->
+  <section class="bg-[#1D3445] px-4 py-20 sm:px-8 md:px-12">
+
+    <div class="mx-auto max-w-7xl">
+
+      <div class="mb-12">
+
+        <p class="mb-3 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          DESIGN INSPIRATION
+        </p>
+
+        <h2 class="font-serif text-3xl sm:text-4xl">
+          The Creative Concept  
+        </h2>
+
+        <p class="mt-5 max-w-2xl text-sm leading-8 text-[#d4c9b9]">
+          Konsep desain halaman ini terinspirasi dari identitas
+          Angke Restaurant. Setiap elemen dipilih untuk menciptakan
+          kesan klasik, elegan, dan tetap nyaman digunakan.
+        </p>
+
+      </div>
+
+
+      <div class="grid gap-6 md:grid-cols-3">
+
+        <article class="border-l-2 border-[#D6A052] bg-[#254356] p-7">
+
+          <p class="mb-4 text-3xl font-serif text-[#D6A052]">
+            01
+          </p>
+
+          <h3 class="mb-3 font-serif text-2xl">
+            Color Identity
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Warna biru gelap dan emas digunakan untuk
+            membangun suasana elegan sekaligus mempertahankan
+            konsistensi identitas visual website.
+          </p>
+
+        </article>
+
+
+        <article class="border-l-2 border-[#D6A052] bg-[#254356] p-7">
+
+          <p class="mb-4 text-3xl font-serif text-[#D6A052]">
+            02
+          </p>
+
+          <h3 class="mb-3 font-serif text-2xl">
+            Visual Storytelling
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Penggunaan foto makanan dan interior membantu
+            menyampaikan suasana serta cerita restoran
+            melalui pendekatan visual.
+          </p>
+
+        </article>
+
+
+        <article class="border-l-2 border-[#D6A052] bg-[#254356] p-7">
+
+          <p class="mb-4 text-3xl font-serif text-[#D6A052]">
+            03
+          </p>
+
+          <h3 class="mb-3 font-serif text-2xl">
+            Modern Layout
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Tata letak responsif, tipografi serif,
+            dan penggunaan ruang yang seimbang membuat
+            halaman lebih rapi dan mudah dibaca.
+          </p>
+
+        </article>
+
+      </div>
+
+
+      <!-- COLOR PALETTE -->
+      <div class="mt-12 rounded-2xl border border-[#D6A052]/30 p-6 sm:p-8">
+
+        <h3 class="mb-6 font-serif text-2xl">
+          My Design Color Palette
+        </h3>
+
+        <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+
+          <div>
+            <div class="h-20 rounded-lg border border-white/10 bg-[#1D3445]"></div>
+            <p class="mt-3 text-sm font-semibold">Deep Navy</p>
+            <p class="text-xs text-[#c8bdad]">#1D3445</p>
+          </div>
+
+          <div>
+            <div class="h-20 rounded-lg border border-white/10 bg-[#254356]"></div>
+            <p class="mt-3 text-sm font-semibold">Ocean Blue</p>
+            <p class="text-xs text-[#c8bdad]">#254356</p>
+          </div>
+
+          <div>
+            <div class="h-20 rounded-lg border border-white/10 bg-[#D6A052]"></div>
+            <p class="mt-3 text-sm font-semibold">Heritage Gold</p>
+            <p class="text-xs text-[#c8bdad]">#D6A052</p>
+          </div>
+
+          <div>
+            <div class="h-20 rounded-lg border border-white/10 bg-[#e7ddcf]"></div>
+            <p class="mt-3 text-sm font-semibold">Warm Cream</p>
+            <p class="text-xs text-[#c8bdad]">#e7ddcf</p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- BLOG / CREATIVE JOURNAL -->
+  <section id="journal"
+          class="bg-[#254356] px-4 py-20 sm:px-8 md:px-12">
+
+    <div class="mx-auto max-w-7xl">
+
+      <div class="mb-12 text-center">
+
+        <p class="mb-3 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          CREATIVE JOURNAL
+        </p>
+
+        <h2 class="font-serif text-3xl sm:text-4xl">
+          Stories Behind The Experience
+        </h2>
+
+        <p class="mx-auto mt-5 max-w-2xl text-sm leading-8 text-[#d4c9b9]">
+          Catatan singkat mengenai budaya, tradisi,
+          dan pengalaman yang menjadi inspirasi dalam
+          pengembangan halaman kreatif ini.
+        </p>
+
+      </div>
+
+
+      <div class="grid gap-7 md:grid-cols-3">
+
+        <article class="rounded-xl border border-[#D6A052]/30 bg-[#1D3445] p-7">
+
+          <p class="mb-3 text-xs tracking-widest text-[#D6A052]">
+            JOURNAL 01 / CULTURE
+          </p>
+
+          <h3 class="mb-4 font-serif text-2xl">
+            The Beauty of Chinese Heritage
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Budaya merupakan bagian penting dari identitas
+            sebuah tempat. Melalui desain interior, dekorasi,
+            dan suasana, nilai tradisi dapat tetap terasa
+            dalam pengalaman modern.
+          </p>
+
+        </article>
+
+
+        <article class="rounded-xl border border-[#D6A052]/30 bg-[#1D3445] p-7">
+
+          <p class="mb-3 text-xs tracking-widest text-[#D6A052]">
+            JOURNAL 02 / CULINARY
+          </p>
+
+          <h3 class="mb-4 font-serif text-2xl">
+            The Meaning of Authentic Taste
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Kuliner bukan hanya tentang makanan,
+            tetapi juga tentang cerita, tradisi,
+            dan pengalaman yang diwariskan
+            dari satu generasi ke generasi berikutnya.
+          </p>
+
+        </article>
+
+
+        <article class="rounded-xl border border-[#D6A052]/30 bg-[#1D3445] p-7">
+
+          <p class="mb-3 text-xs tracking-widest text-[#D6A052]">
+            JOURNAL 03 / EXPERIENCE
+          </p>
+
+          <h3 class="mb-4 font-serif text-2xl">
+            Creating Memorable Moments
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Pengalaman bersantap yang berkesan tercipta
+            melalui perpaduan suasana, pelayanan,
+            dan kebersamaan bersama orang-orang terdekat.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- HOBBIES & CREATIVE INTERESTS -->
+  <section id="hobbies"
+          class="bg-[#1D3445] px-4 py-20 sm:px-8 md:px-12">
+
+    <div class="mx-auto max-w-7xl">
+
+      <div class="mb-12 text-center">
+
+        <p class="mb-3 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          MY PERSONAL INTERESTS
+        </p>
+
+        <h2 class="font-serif text-3xl text-[#e7ddcf] sm:text-4xl">
+          Hobbies & Creative Interests
+        </h2>
+
+        <p class="mx-auto mt-5 max-w-2xl text-sm leading-8 text-[#d4c9b9]">
+          Beberapa minat dan kegiatan kreatif yang menjadi
+          inspirasi saya dalam mengeksplorasi budaya,
+          kuliner, seni visual, dan perkembangan teknologi.
+        </p>
+
+      </div>
+
+      <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-4">
+
+        <!-- HOBBY 1 -->
+        <article class="group border border-[#D6A052]/30 bg-[#254356] p-7 transition duration-300 hover:-translate-y-2">
+
+          <p class="mb-5 text-4xl">🏮</p>
+
+          <h3 class="mb-4 font-serif text-xl text-[#D6A052]">
+            Exploring Chinese Heritage
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+             Mengenal budaya Tionghoa melalui tradisi keluarga,
+             nilai leluhur, perayaan, dan kebiasaan yang diwariskan
+             turun-temurun. Hal ini membuat saya lebih memahami
+             makna tradisi serta pentingnya menjaga identitas budaya.
+          </p>
+
+        </article>
+
+        <!-- HOBBY 2 -->
+        <article class="group border border-[#D6A052]/30 bg-[#254356] p-7 transition duration-300 hover:-translate-y-2">
+
+          <p class="mb-5 text-4xl">🥢</p>
+
+          <h3 class="mb-4 font-serif text-xl text-[#D6A052]">
+            Culinary Exploration
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Mengeksplorasi berbagai hidangan tradisional dan
+            mengenal kekayaan cita rasanya. Setiap sajian memiliki
+            cerita, mulai dari bahan, cara pengolahan, hingga resep
+            yang diwariskan dari generasi ke generasi.
+          </p>
+
+        </article>
+
+        <!-- HOBBY 3 -->
+        <article class="group border border-[#D6A052]/30 bg-[#254356] p-7 transition duration-300 hover:-translate-y-2">
+
+          <p class="mb-5 text-4xl">📸</p>
+
+          <h3 class="mb-4 font-serif text-xl text-[#D6A052]">
+            Photography & Visual Stories
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Mengabadikan berbagai objek, suasana, dan keindahan
+            visual melalui foto dan video. Ketertarikan ini membantu
+            saya memahami komposisi, pencahayaan, serta cara
+            menyampaikan cerita melalui sebuah gambar.
+          </p>
+
+        </article>
+
+        <!-- HOBBY 4 -->
+        <article class="group border border-[#D6A052]/30 bg-[#254356] p-7 transition duration-300 hover:-translate-y-2">
+
+          <p class="mb-5 text-4xl">💻</p>
+
+          <h3 class="mb-4 font-serif text-xl text-[#D6A052]">
+            Web Design & Creativity
+          </h3>
+
+          <p class="text-sm leading-7 text-[#d4c9b9]">
+            Mengerjakan proyek website menggunakan Visual Studio Code
+            sebagai editor kode, dengan HTML untuk menyusun struktur
+            halaman, Tailwind CSS untuk mengatur desain dan tata letak
+            responsif, serta JavaScript untuk mendukung interaksi
+            menu navigasi.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- MY PERSONAL INITIATIVE -->
+  <section id="personal-initiative"
+          class="bg-[#254356] px-4 py-20 sm:px-8 md:px-12">
+
+    <div class="mx-auto max-w-7xl">
+
+      <div class="mb-12 text-center">
+
+        <p class="mb-3 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          MY INITIATIVE & CREATIVITY
+        </p>
+
+        <h2 class="font-serif text-3xl text-[#e7ddcf] sm:text-4xl">
+          Keeping Heritage Alive Across Generations
+        </h2>
+
+        <p class="mx-auto mt-5 max-w-3xl text-sm leading-8 text-[#d4c9b9]">
+          Sebuah gagasan pribadi untuk mengenalkan,
+          menghargai, dan melestarikan warisan budaya
+          Tionghoa agar tetap hidup dan dikenal oleh
+          generasi sekarang hingga generasi mendatang.
+        </p>
+
+      </div>
+
+      <div class="grid items-stretch gap-10 md:grid-cols-2">
+
+        <!-- PERSONAL IDEA -->
+        <div class="border-l-2 border-[#D6A052] bg-[#1D3445] p-7 sm:p-9">
+
+          <p class="mb-4 text-xs font-bold tracking-[0.3em] text-[#D6A052]">
+            THE IDEA BEHIND THE PROJECT
+          </p>
+
+          <h3 class="mb-5 font-serif text-2xl text-[#e7ddcf] sm:text-3xl">
+            A Heritage That Lives Through Generations
+          </h3>
+
+          <p class="mb-5 text-justify text-sm leading-8 text-[#d4c9b9]">
+            Saya memiliki gagasan bahwa budaya Tionghoa
+            merupakan warisan berharga yang tidak seharusnya
+            hilang ditelan perkembangan zaman. Budaya ini
+            bukan sekadar peninggalan masa lalu, melainkan
+            identitas dan nilai kehidupan yang diwariskan
+            secara turun-temurun dari satu generasi
+            kepada generasi berikutnya.
+          </p>
+
+          <p class="mb-5 text-justify text-sm leading-8 text-[#d4c9b9]">
+            Melalui tradisi keluarga, kuliner khas, perayaan,
+            nilai leluhur, serta kebiasaan yang terus dijaga,
+            budaya Tionghoa memiliki cerita dan makna yang
+            perlu dikenal serta dihargai. Perubahan zaman
+            boleh membawa perkembangan baru, tetapi jangan
+            sampai membuat generasi muda melupakan akar
+            budaya dan identitas yang telah diwariskan.
+          </p>
+
+          <p class="text-justify text-sm leading-8 text-[#d4c9b9]">
+            Saya percaya bahwa setiap generasi memiliki
+            tanggung jawab untuk menjaga, mengenalkan,
+            dan meneruskan warisan budaya tersebut.
+            Dengan demikian, nilai-nilai tradisi akan tetap
+            hidup, berkembang, dan memiliki tempat
+            dalam kehidupan generasi mendatang.
+          </p>
+
+        </div>
+
+        <!-- PERSONAL PURPOSE -->
+        <div class="rounded-xl border-2 border-[#D6A052] bg-[#e7ddcf] p-8 shadow-lg sm:p-10">
+
+          <p class="mb-4 text-xs font-bold tracking-[0.3em] text-[#1D3445]">
+            MY PURPOSE & CREATIVITY
+          </p>
+
+          <h3 class="mb-5 font-serif text-2xl text-[#1D3445] sm:text-3xl">
+            Bringing Tradition Into The Modern World
+          </h3>
+
+          <p class="mb-5 text-justify text-sm leading-8 text-[#1D3445]">
+            Melalui proyek website Angke Restaurant ini,
+            saya ingin memperlihatkan bahwa budaya dapat
+            diperkenalkan melalui cara yang lebih modern
+            dan menarik, salah satunya melalui media digital.
+          </p>
+
+          <p class="mb-5 text-justify text-sm leading-8 text-[#1D3445]">
+            Saya menggabungkan unsur visual, cerita kuliner,
+            suasana restoran, serta desain website untuk
+            menggambarkan kekayaan budaya Tionghoa.
+            Setiap elemen dirancang agar pengunjung tidak
+            hanya melihat sebuah restoran, tetapi juga
+            dapat mengenal nilai tradisi dan cerita
+            yang ada di baliknya.
+          </p>
+
+          <p class="text-justify text-sm leading-8 text-[#1D3445]">
+            Harapan saya, karya sederhana ini dapat menjadi
+            salah satu bentuk apresiasi terhadap warisan
+            budaya serta mengingatkan kita bahwa tradisi
+            yang dijaga hari ini merupakan bagian penting
+            dari identitas generasi di masa depan.
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- PROJECT CREATOR -->
+      <div class="mt-14 border border-[#D6A052]/40 bg-[#1D3445] px-6 py-10 text-center sm:px-12">
+
+        <p class="mb-4 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+          PROJECT CREATOR
+        </p>
+
+        <h3 class="font-serif text-3xl text-[#e7ddcf] sm:text-4xl">
+          Dian Marcell Hutagaol
+        </h3>
+
+        <p class="mt-3 text-sm text-[#d4c9b9]">
+          Mahasiswa | Website Development Project
+        </p>
+
+        <div class="mx-auto my-6 h-px w-20 bg-[#D6A052]"></div>
+
+        <p class="mx-auto max-w-2xl text-sm italic leading-8 text-[#d4c9b9]">
+          "Budaya bukan hanya tentang warisan masa lalu,
+          tetapi tentang identitas yang harus terus dijaga,
+          dihargai, dan diteruskan kepada generasi mendatang."
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FINAL SECTION -->
+  <section class="bg-[#1D3445] px-4 py-20 sm:px-8 md:px-12">
+
+    <div class="mx-auto max-w-5xl border border-[#D6A052]/40 px-6 py-12 text-center sm:px-12 sm:py-16">
+
+      <p class="mb-4 text-xs font-bold tracking-[0.4em] text-[#D6A052]">
+        DISCOVER MORE
+      </p>
+
+      <h2 class="font-serif text-3xl sm:text-4xl">
+        Experience The World of Angke
+      </h2>
+
+      <p class="mx-auto mb-8 mt-5 max-w-2xl text-sm leading-8 text-[#d4c9b9]">
+        Jelajahi lebih jauh perjalanan kuliner,
+        suasana restoran, dan berbagai pilihan
+        pengalaman yang ditawarkan Angke Restaurant.
+      </p>
+
+      <a
+        href="https://angke.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-block bg-[#D6A052] px-9 py-4 text-xs font-bold tracking-widest text-[#1D3445] transition hover:bg-[#e8bd7e] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#D6A052]">
+        VISIT OFFICIAL WEBSITE
+      </a>
+
+    </div>
+
+  </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="border-t border-[#D6A052]/30 bg-[#1D3445] px-4 py-8 text-center text-xs text-[#D6A052]">
+
+    <div class="mb-4 flex flex-wrap justify-center gap-5">
+
+      <a href="https://fti.unai.edu/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="transition hover:text-white">
+        FTI UNAI
+      </a>
+
+      <a href="https://unai.edu/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="transition hover:text-white">
+        UNAI WEBSITE
+      </a>
+
+    </div>
+
+    © 2026 Angke Restaurant. All Rights Reserved.
+
+  </footer>
+
+
+  <!-- JAVASCRIPT MENU -->
+  <script>
+
+    const menuToggle = document.getElementById("menuToggle");
+
+    const mainNav = document.getElementById("mainNav");
+
+    if (menuToggle && mainNav) {
+
+      menuToggle.addEventListener("click", () => {
+
+        const open = !mainNav.classList.contains("hidden");
+
+        mainNav.classList.toggle("hidden");
+
+        mainNav.classList.toggle("flex");
+
+        menuToggle.setAttribute("aria-expanded", String(!open));
+
+      });
+
+    }
+
+  </script>
+
+  </body>
+  </html>
